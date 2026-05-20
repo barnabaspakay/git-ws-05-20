@@ -14,4 +14,7 @@ cd - change directory
 ## git commands
 ### git 4 ütemű fekvőtámasz
 
-1.
+1. git status
+1. git add
+1. git commit -m ""
+1. git push/pull
