@@ -20,3 +20,4 @@ cd - change directory
 1. git push/pull
 
 ### gitignore
+it is important :)
